@@ -22,7 +22,7 @@ export default function AddSchool() {
         formData.append("image", data.image[0]);
       }
 
-      const res = await fetch('/api/add-school', {
+      const res = await fetch('/api/schools/add-school', {
         method: 'POST',
         body: formData,
       });
@@ -78,4 +78,6 @@ export default function AddSchool() {
       `}</style>
     </div>
   );
+  
+
 }

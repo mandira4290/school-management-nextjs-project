@@ -3,7 +3,7 @@
 import multer from 'multer';
 import path from 'path';
 import fs from 'fs';
-import pool from '../../lib/db';
+import pool from '../../../lib/db';
 
 // Ensure upload directory exists
 const uploadDir = path.join(process.cwd(), 'public/schoolImages');

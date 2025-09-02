@@ -102,25 +102,38 @@ export default function ShowSchools() {
           box-shadow: 0 6px 20px rgba(0,0,0,0.15);
         }
 
-        .image-container {
-          width: 100%;
-          height: 180px;
-          background: #f8f8f8;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-        }
+      .image-container {
+  width: 100%;
+  height: 350px;
+  background: #f8f8f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid green;
+  border-radius: 5px;
+}
 
-        .image-container img {
-          max-width: 100%;
-          max-height: 100%;
-          object-fit: contain;
-        }
+.image-container img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
 
-        .info {
-          padding: 1rem;
-          text-align: left;
-        }
+        
+          @media (max-width: 480px) {
+  .image-container {
+    height: 120px;       /* smaller image height */
+  }
+  .header h1 {
+    font-size: 1.5rem;   /* smaller heading */
+  }
+  .info p {
+    font-size: 0.85rem;  /* smaller text */
+  }
+  .header input {
+    width: 95%;           /* search bar almost full width */
+  }
+}
 
         .info p {
           margin: 0.3rem 0;
