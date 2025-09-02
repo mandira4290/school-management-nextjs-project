@@ -10,7 +10,7 @@ export default function ShowSchools() {
   useEffect(() => {
     const fetchSchools = async () => {
       try {
-        const res = await fetch("/api/get-schools");
+        const res = await fetch("/api/schools/get-schools");
         const data = await res.json();
         setSchools(data.schools);
         setFilteredSchools(data.schools); // Initially show all
